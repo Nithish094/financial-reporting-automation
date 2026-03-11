@@ -1,0 +1,21 @@
+metric_name,metric_id
+Market Cap(in B USD),1
+Revenue,2
+Gross Profit,3
+Net Income,4
+Earning Per Share,5
+EBITDA,6
+Share Holder Equity,7
+Cash Flow from Operating,8
+Cash Flow from Investing,9
+Cash Flow from Financial Activities,10
+Current Ratio,11
+Debt/Equity Ratio,12
+ROE,13
+ROA,14
+ROI,15
+Net Profit Margin,16
+Free Cash Flow per Share,17
+Return on Tangible Equity,18
+Number of Employees,19
+Inflation Rate(in US),20

@@ -1,0 +1,13 @@
+Company,Category,company_id
+AAPL,IT,1
+MSFT,IT,2
+GOOG,IT,3
+PYPL,FinTech,4
+AIG,Bank,5
+PCG,Manufacturing,6
+SHLDQ,Finance,7
+MCD,FOOD,8
+BCS,BANK,9
+NVDA,ELEC,10
+INTC,ELEC,11
+AMZN,LOGI,12
